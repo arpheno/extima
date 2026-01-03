@@ -1,0 +1,19 @@
+{
+  "name": "extima",
+  "version": "1.0.0",
+  "description": "Local-only diary app with LLM support",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "prepare": "husky"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "GPL-3.0",
+  "devDependencies": {
+    "husky": "^9.1.7"
+  }
+}
